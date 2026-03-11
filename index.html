@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PinkGift | Elegant Gifting</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="theme-switcher">
+      <button onclick="setTheme('pink')" style="background: #ff4d88"></button>
+      <button onclick="setTheme('purple')" style="background: #7b4dff"></button>
+      <button onclick="setTheme('blue')" style="background: #2196f3"></button>
+    </div>
+
+    <nav>
+      <div class="nav-container">
+        <h1 class="logo">Pink<span>Gift</span></h1>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#products">Collection</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="cart-btn">Cart (0)</button>
+      </div>
+    </nav>
+
+    <section id="home">
+      <div class="hero">
+        <div class="hero-content">
+          <span>Premium Gift Store</span>
+          <h2>Elegant Gifts For<br />Every Occasion</h2>
+          <p>Handpicked treasures delivered with love and care.</p>
+          <a href="#products" class="cta-btn">Shop Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-header">
+        <h2>Our Services</h2>
+        <p>We handle your emotions with professional care</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon">🎁</div>
+          <h3>Customized Gifts</h3>
+          <p>Personalized with names and photos for a unique touch.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">✨</div>
+          <h3>Luxury Packaging</h3>
+          <p>Premium wrapping that makes a statement before opening.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">🚀</div>
+          <h3>Express Delivery</h3>
+          <p>Fast delivery for those last-minute birthday surprises.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section bg-light">
+      <div class="section-header">
+        <h2>Our Gift Collection</h2>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="img-container">
+            <img src="assets/birthday-gift.jpg" alt="Gift" />
+            <span class="tag">Bestseller</span>
+          </div>
+          <h3>Birthday Gift Box</h3>
+          <p class="price">₹999</p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="img-container">
+            <img src="assets/chocolate-hamper.jpg" alt="Chocolate" />
+          </div>
+          <h3>Chocolate Hamper</h3>
+          <p class="price">₹599</p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="img-container">
+            <img src="assets/anniversary-gift.jpg" alt="Anniversary" />
+            <span class="tag">New</span>
+          </div>
+          <h3>Anniversary Bouquet</h3>
+          <p class="price">₹1299</p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="img-container">
+            <img src="assets/surprise-gift.jpg" alt="Surprise" />
+          </div>
+          <h3>Surprise Gift Box</h3>
+          <p class="price">₹899</p>
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="contact-container">
+        <h2>Get In Touch</h2>
+        <form>
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <textarea placeholder="Your Message" rows="5"></textarea>
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 PinkGift Store • Crafted with Elegance</p>
+    </footer>
+
+    <script>
+      function setTheme(color) {
+        const colors = {
+          pink: { main: "#ff4d88", light: "#fff0f5" },
+          purple: { main: "#7b4dff", light: "#f5f0ff" },
+          blue: { main: "#2196f3", light: "#f0f7ff" },
+        };
+        document.documentElement.style.setProperty(
+          "--main",
+          colors[color].main,
+        );
+        document.documentElement.style.setProperty(
+          "--light",
+          colors[color].light,
+        );
+      }
+    </script>
+  </body>
+</html>
